@@ -1,0 +1,21 @@
+Banking Application - Functional Requirements
+
+1. Login
+The system shall allow a registered customer to log in using a valid username and password.
+Account must be locked for 30 minutes after 3 consecutive failed login attempts.
+Password must be at least 8 characters with one uppercase letter, one number, and one special character.
+
+2. Fund Transfer
+The system shall allow a registered customer to transfer funds between their own accounts.
+Minimum transfer amount is Rs. 1, maximum is Rs. 5,00,000 per transaction.
+OTP verification sent to the registered mobile number is mandatory before completing any transfer.
+OTP expires after 5 minutes.
+
+3. Balance Inquiry
+The system shall display the current available balance for a logged-in customer's linked accounts.
+Balance must reflect any transaction within 2 seconds of completion.
+
+4. Beneficiary Addition
+The system shall allow a customer to add a new beneficiary using account number, IFSC code, and beneficiary name.
+A newly added beneficiary can only receive funds after a 30-minute cooling period.
+Duplicate beneficiary account numbers for the same customer are not allowed.

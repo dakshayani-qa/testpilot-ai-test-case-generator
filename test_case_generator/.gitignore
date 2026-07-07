@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Project-specific generated files
+output/*.xlsx
+output/chroma_db/
+!output/.gitkeep
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
