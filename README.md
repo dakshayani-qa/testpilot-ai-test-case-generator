@@ -218,6 +218,28 @@ ollama pull llama3.2
 streamlit run app.py
 ```
 
+
+https://github.com/user-attachments/assets/a4075648-d3cf-4030-a7d1-16a6c6f660e8
+
+
+
+https://github.com/user-attachments/assets/422297a3-757f-4823-b55c-71acd349cf62
+
+<img width="720" height="384" alt="part1_highlight" src="https://github.com/user-attachments/assets/05a0f1fd-48fe-4835-a313-6d404a72a55a" />
+<img width="720" height="384" alt="full_demo_highlight" src="https://github.com/user-attachments/assets/4d84ce5a-cc61-44c4-b95b-9cee6249ed1c" />
+<img width="720" height="384" alt="full_demo_highlight" src="https://github.com/user-attachments/assets/6067f695-69c6-4a27-9620-f4c557be3ebc" />
+
+
+https://github.com/user-attachments/assets/4b935ae1-4888-43b8-9ba4-220384a29a65
+
+
+
+https://github.com/user-attachments/assets/6c162900-67f2-4a38-9bb5-d77c735df007
+
+<img width="720" height="384" alt="part1_highlight" src="https://github.com/user-attachments/assets/535efe2f-1250-4979-8fb8-8bcbce09a028" />
+
+
+
 ---
 
 # 📋 Types of Test Cases Generated
